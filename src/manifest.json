@@ -1,0 +1,13 @@
+{
+  "apiVersion": 1,
+  "id": "exam-trainer",
+  "name": "Exam Trainer",
+  "icon": "clipboard-check",
+  "version": "0.3.0",
+  "minAppVersion": "0.8.0",
+  "author": "emilehardtner",
+  "description": "Practice exams under exam conditions: solve real past exams directly on their pages, or let the model create new exams from your lecture notes and past exams. Grading marks each task correct or wrong and shows where it went wrong; weak spots flow back into Teaching. Uses your configured model (may use quota).",
+  "main": "main.js",
+  "backend": "backend.cjs",
+  "styles": "styles.css"
+}

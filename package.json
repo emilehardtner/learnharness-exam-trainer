@@ -1,0 +1,15 @@
+{
+  "name": "learnharness-exam-trainer",
+  "version": "0.3.0",
+  "description": "Exam Trainer plugin for LearnHarness",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "pdfjs-dist": "^6.5.438"
+  }
+}
